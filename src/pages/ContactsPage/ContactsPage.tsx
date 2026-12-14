@@ -1,5 +1,5 @@
 import React from 'react';
-import contactsImage from '../../assets/images/Mail.png';
+import contactsImage from '../../assets/images/mail.webp';
 import './ContactsPage.scss';
 import { Social } from '../../components/Social/Social';
 import { MessageForm } from '../../components/MessageForm/MessageForm';
@@ -17,11 +17,8 @@ export const ContactsPage: React.FC = () => {
       <div className="divisor"></div>
 
       <div className="user-form">
-        <h1 className="contacts-header">Send me a message</h1>
-        <p className="contacts-reply">
-          If you have any questions, send me a message.
-          <br /> I will reply to you within 24 hours!
-        </p>
+        <h1 className="contacts-header">Contact</h1>
+        <p className="contacts-reply">Write about a role or a project.</p>
         <MessageForm />
       </div>
     </section>

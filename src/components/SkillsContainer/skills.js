@@ -91,4 +91,109 @@ export const skills = [
     name: 'Socket.io',
     image: images.socketio,
   },
+  {
+    id: 19,
+    name: 'PixiJS',
+    image: images.pixijs,
+  },
+  {
+    id: 20,
+    name: 'WebGL',
+    image: images.webgl,
+  },
+  {
+    id: 21,
+    name: 'Spine',
+    image: images.spine,
+  },
+  {
+    id: 22,
+    name: 'XState',
+    image: images.xstate,
+  },
+  {
+    id: 23,
+    name: 'Svelte',
+    image: images.svelte,
+  },
+  {
+    id: 24,
+    name: 'Vue.js',
+    image: images.vuejs,
+  },
+  {
+    id: 25,
+    name: 'Lottie',
+    image: images.lottie,
+  },
+  {
+    id: 26,
+    name: 'GSAP',
+    image: images.gsap,
+  },
+  {
+    id: 27,
+    name: 'Express.js',
+    image: images.express,
+  },
+  {
+    id: 28,
+    name: 'MySQL',
+    image: images.mysql,
+  },
+  {
+    id: 29,
+    name: 'Firebase',
+    image: images.firebase,
+  },
+  {
+    id: 30,
+    name: 'Figma',
+    image: images.figma,
+  },
+  {
+    id: 31,
+    name: 'Zeplin',
+    image: images.zeplin,
+  },
+  {
+    id: 32,
+    name: 'Photoshop',
+    image: images.photoshop,
+  },
+  {
+    id: 33,
+    name: 'Jira',
+    image: images.jira,
+  },
+  {
+    id: 34,
+    name: 'Docker',
+    image: images.docker,
+  },
+  {
+    id: 35,
+    name: 'FontForge',
+    image: images.fontforge,
+  },
+  {
+    id: 36,
+    name: 'Cypress',
+    image: images.cypress,
+  },
+  {
+    id: 37,
+    name: 'Claude',
+    image: images.claude,
+  },
+  {
+    id: 38,
+    name: 'Cursor',
+    image: images.cursor,
+  },
+  {
+    id: 39,
+    name: 'Codex',
+    image: images.codex,
+  },
 ];

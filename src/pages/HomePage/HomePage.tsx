@@ -1,6 +1,6 @@
 import React from 'react';
 import './HomePage.scss';
-import avatar from '../../assets/images/avatar2.png';
+import avatar from '../../assets/images/portrait.webp';
 import { Link } from 'react-router-dom';
 
 export const HomePage: React.FC = () => {
@@ -8,16 +8,18 @@ export const HomePage: React.FC = () => {
     <>
       <section className="hello-wrapper">
         <div className="hello-container">
-          <h1 className="message">Hi! I&apos;m{'\n'}Artsiom Sauchuk.</h1>
-          <p className="description">
-            Front-end / Back-end JavaScript Developer
-          </p>
+          <h1 className="message">Artsiom Sauchuk</h1>
+          <p className="description">Game client engineer · Rendering lead</p>
           <Link className="hire-button" to="contacts">
-            Hire me!
+            Get in touch
           </Link>
         </div>
         <div className="avatar-background-circle"></div>
-        <img className="avatar-image" src={avatar} alt="avatar-image" />
+        <img
+          className="avatar-image"
+          src={avatar}
+          alt="Portrait of Artsiom Sauchuk"
+        />
       </section>
     </>
   );

@@ -1,4 +1,4 @@
-import React, { ChangeEvent, useRef } from 'react';
+import React, { useRef } from 'react';
 
 import { Values } from '../../interfaces/values';
 import { Formik, Field, Form, FormikHelpers, ErrorMessage } from 'formik';
@@ -49,7 +49,7 @@ export const MessageForm: React.FC = () => {
         }
       }}
     >
-      {({ setFieldValue }) => (
+      {() => (
         <Form className="input-container">
           <div className="label-container">
             <label htmlFor="username">Name:</label>
@@ -97,21 +97,6 @@ export const MessageForm: React.FC = () => {
             placeholder="Enter your message here"
             type="text"
           />
-
-          {/* <label htmlFor="file">Choose a file &#40;optional&#41;:</label>
-          <Field
-            innerRef={fileRef}
-            className="input-field choose-file"
-            id="file"
-            name="file"
-            type="file"
-            value={undefined}
-            onChange={(event: ChangeEvent<HTMLInputElement>) => {
-              if (event.target.files != null) {
-                setFieldValue('file', event.target.files[0]);
-              }
-            }}
-          /> */}
 
           <button className="send-button" type="submit">
             Send

@@ -8,7 +8,7 @@ export const SkillsContainer: React.FC = () => {
   return (
     <div className="skills-wrapper">
       <div className="skills-container">
-        <h2 className="skills-header">Professional skillset:</h2>
+        <h2 className="skills-header">Skills</h2>
         {skills.map((skill: SkillCardInt) => {
           return <SkillCard key={skill.id} {...skill} />;
         })}

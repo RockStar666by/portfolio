@@ -1,6 +1,8 @@
 import axios from 'axios';
 import { Values } from '../interfaces/values';
 
+const sendFailed = 'Message could not be sent. Please use email or Telegram.';
+
 export const sendMessage = (values: Values) => {
   axios
     .post(
@@ -11,33 +13,24 @@ export const sendMessage = (values: Values) => {
         text: `*Name: *${values.username}\n*E-mail: *${values.email}\n\n*Message: *${values.message}`,
       }
     )
-    .then(function (response) {
-      console.log(response);
+    .then((response) => {
       if (response.status === 200) {
-        alert('Message sent!');
+        alert('Message sent.');
+      } else {
+        alert(sendFailed);
       }
     })
-    .catch(function (error) {
-      console.log(error);
-      if (error.status === 400) {
-        alert('Message successfully sent!');
-      }
+    .catch(() => {
+      alert(sendFailed);
     });
 };
 
 export const sendFile = (fileData: FormData) => {
-  axios
-    .post(
-      `https://api.telegram.org/${process.env.REACT_APP_TG_BOT_TOKEN}/sendDocument`,
-      fileData,
-      {
-        headers: { 'Content-Type': 'multipart/form-data' },
-      }
-    )
-    .then(function (response) {
-      console.log(response);
-    })
-    .catch(function (error) {
-      console.log(error);
-    });
+  axios.post(
+    `https://api.telegram.org/${process.env.REACT_APP_TG_BOT_TOKEN}/sendDocument`,
+    fileData,
+    {
+      headers: { 'Content-Type': 'multipart/form-data' },
+    }
+  );
 };

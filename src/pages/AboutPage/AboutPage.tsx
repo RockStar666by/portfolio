@@ -1,13 +1,13 @@
 import React from 'react';
-import aboutImage from '../../assets/images/Account.png';
+import aboutImage from '../../assets/images/account.webp';
 import './AboutPage.scss';
 import { PageInfo } from '../../components/PageInfo/PageInfo';
 import { Timeline } from '../../components/Timeline/Timeline';
 import { SkillsContainer } from '../../components/SkillsContainer/SkillsContainer';
 
 const pageInfo = {
-  header: 'About me.',
-  text: 'Long story short. A few words about myself.',
+  header: 'About',
+  text: 'Game client engineer and rendering lead at SportData since July 2024. I ship PixiJS and Spine slot clients.',
   image: aboutImage,
 };
 

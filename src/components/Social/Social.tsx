@@ -8,8 +8,9 @@ import facebookIcon from '../../assets/icons/facebook.png';
 export const Social: React.FC = () => {
   return (
     <div className="contacts-container">
+      <span className="contacts">Minsk, Belarus</span>
       <a className="contacts" href="tel:+375297915836">
-        Phone: +375 29 7915836
+        Phone: +375 29 791 58 36
       </a>
       <a className="contacts" href="mailto:savchuk799@gmail.com">
         E-mail: savchuk799@gmail.com

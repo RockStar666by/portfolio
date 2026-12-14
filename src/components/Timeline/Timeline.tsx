@@ -6,29 +6,54 @@ export const Timeline: React.FC = () => {
     <div className="timeline-wrapper">
       <div className="timeline-container">
         <div className="post">
-          <div className="title">May 2017</div>
+          <div className="title big">2024 – now</div>
           <div className="body">
             <p>
-              Graduated from Belarusian National Technical University (BNTU)
-              with a bachelor degree in Electric Power Systems.
+              Game client engineer and rendering lead at SportData since July
+              2024. I ship PixiJS and Spine slot clients.
+            </p>
+            <a className="link" href="https://promatic.com">
+              Game demos
+            </a>
+          </div>
+        </div>
+        <div className="post">
+          <div className="title">2022 – 2026</div>
+          <div className="body">
+            <p>
+              Mentor at The Rolling Scopes School from May 2022 to September
+              2026, part-time and remote. Reviewed student work and ran
+              technical interviews.
             </p>
           </div>
         </div>
         <div className="post">
-          <div className="title">September 2019</div>
+          <div className="title">2022 – 2024</div>
           <div className="body">
             <p>
-              Made a life changing decision to connect my life with
-              Front-End/JavaScript
+              Frontend developer at AIBY / BP Mobile from May 2022 to July 2024.
+              Product UI and internal tools in React, Svelte, Vue, and Node.js.
             </p>
           </div>
         </div>
         <div className="post">
-          <div className="title">July 2021</div>
+          <div className="title">2021</div>
+          <div className="body">
+            <p>Completed The Rolling Scopes School React course (2021 Q3).</p>
+            <a
+              className="link"
+              href="https://app.rs.school/certificate/ith7gxcc"
+            >
+              View certificate
+            </a>
+          </div>
+        </div>
+        <div className="post">
+          <div className="title">2021</div>
           <div className="body">
             <p>
-              Succesfully completed &quot;The Rolling Scopes School
-              JAVASCRIPT/FRONT-END 2021Q1 (JAVASCRIPT)&quot; course
+              Completed The Rolling Scopes School JavaScript/Front-end
+              certificate.
             </p>
             <a
               className="link"
@@ -39,24 +64,12 @@ export const Timeline: React.FC = () => {
           </div>
         </div>
         <div className="post">
-          <div className="title">October 2021</div>
+          <div className="title">2012 – 2017</div>
           <div className="body">
             <p>
-              Succesfully completed &quot;The Rolling Scopes School REACT 2021Q3
-              (JAVASCRIPT)&quot; course
+              Graduated from Belarusian National Technical University with a
+              bachelor&apos;s degree in Power Engineering.
             </p>
-            <a
-              className="link"
-              href="https://app.rs.school/certificate/ith7gxcc"
-            >
-              View certificate
-            </a>
-          </div>
-        </div>
-        <div className="post">
-          <div className="title big">October 2021</div>
-          <div className="body">
-            <p>EPAM JS Lab (Minsk) Student</p>
           </div>
         </div>
       </div>
