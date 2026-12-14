@@ -7,7 +7,7 @@ import { SkillsContainer } from '../../components/SkillsContainer/SkillsContaine
 
 const pageInfo = {
   header: 'About',
-  text: 'Game client engineer and rendering lead at SportData since July 2024. I ship PixiJS and Spine slot clients.\n\nMentor at The Rolling Scopes School. Based in Minsk. Russian — native. English — B2.',
+  text: 'Game client engineer and rendering lead at SportData since July 2024. I ship PixiJS and Spine slot clients.',
   image: aboutImage,
 };
 
