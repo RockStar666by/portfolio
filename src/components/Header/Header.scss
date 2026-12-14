@@ -1,5 +1,5 @@
 .App-header {
-  z-index: 1;
+  z-index: 2;
   position: fixed;
   height: 100px;
   width: 100%;
@@ -100,7 +100,7 @@
   outline: 2px solid grey;
 }
 
-@media (max-width: 575.98px) {
+@media (max-width: 1000px) {
   .header-logo {
     left: auto;
     right: 20px;
