@@ -1,94 +1,67 @@
-import * as images from '../../assets/images/skills/index.js';
+import git from '../../assets/images/skills/git.webp';
+import jest from '../../assets/images/skills/jest.webp';
+import js from '../../assets/images/skills/js.webp';
+import mongodb from '../../assets/images/skills/mongodb.webp';
+import nestjs from '../../assets/images/skills/nestjs.webp';
+import nodejs from '../../assets/images/skills/nodejs.webp';
+import postgres from '../../assets/images/skills/postgres.webp';
+import react from '../../assets/images/skills/react.webp';
+import ts from '../../assets/images/skills/ts.webp';
 
-export const skills = [
-  {
-    id: 1,
-    name: 'JavaScript',
-    image: images.js,
-  },
-  {
-    id: 2,
-    name: 'TypeScript',
-    image: images.ts,
-  },
-  {
-    id: 3,
-    name: 'React',
-    image: images.react,
-  },
-  {
-    id: 4,
-    name: 'Redux',
-    image: images.redux,
-  },
-  {
-    id: 5,
-    name: 'SASS/SCSS',
-    image: images.sass,
-  },
-  {
-    id: 6,
-    name: 'HTML',
-    image: images.html,
-  },
-  {
-    id: 7,
-    name: 'CSS',
-    image: images.css,
-  },
-  {
-    id: 8,
-    name: 'Material UI',
-    image: images.mui,
-  },
-  {
-    id: 9,
-    name: 'Formik',
-    image: images.formik,
-  },
-  {
-    id: 10,
-    name: 'Git',
-    image: images.git,
-  },
-  {
-    id: 11,
-    name: 'PostgreSQL',
-    image: images.postgres,
-  },
-  {
-    id: 12,
-    name: 'Mongo DB',
-    image: images.mongodb,
-  },
-  {
-    id: 13,
-    name: 'Node JS',
-    image: images.nodejs,
-  },
-  {
-    id: 14,
-    name: 'Nest JS',
-    image: images.nestjs,
-  },
-  {
-    id: 15,
-    name: 'Jest',
-    image: images.jest,
-  },
-  {
-    id: 16,
-    name: 'Webpack',
-    image: images.webpack,
-  },
-  {
-    id: 17,
-    name: 'Sequelize',
-    image: images.sequelize,
-  },
-  {
-    id: 18,
-    name: 'Socket.io',
-    image: images.socketio,
-  },
+const names = [
+  'PixiJS v5',
+  'PixiJS v8',
+  'WebGL',
+  'Canvas',
+  'Spine',
+  'Blend-run batching',
+  'Draw-call profiling',
+  'Texture pooling',
+  'TypeScript',
+  'JavaScript',
+  'XState',
+  'React',
+  'Svelte',
+  'Vue.js',
+  'Lottie',
+  'GSAP',
+  'Node.js',
+  'Express.js',
+  'Nest.js',
+  'MySQL',
+  'PostgreSQL',
+  'MongoDB',
+  'Firebase',
+  'Figma',
+  'Zeplin',
+  'Photoshop',
+  'Jira',
+  'Git',
+  'Docker',
+  'FontForge',
+  'Jest',
+  'Cypress',
+  'WebSocket',
+  'REST API',
+  'Claude',
+  'Cursor',
+  'Codex',
 ];
+
+const icons = {
+  TypeScript: ts,
+  JavaScript: js,
+  React: react,
+  'Node.js': nodejs,
+  'Nest.js': nestjs,
+  PostgreSQL: postgres,
+  MongoDB: mongodb,
+  Git: git,
+  Jest: jest,
+};
+
+export const skills = names.map((name, index) => ({
+  id: index + 1,
+  name,
+  image: icons[name],
+}));

@@ -1,13 +1,13 @@
 import React from 'react';
-import projectImage from '../../assets/images/Project.png';
+import projectImage from '../../assets/images/project.webp';
 import { ProjectCard } from '../../components/ProjectCard/ProjectCard';
 import './ProjectsPage.scss';
 import { PageInfo } from '../../components/PageInfo/PageInfo';
 import { projects } from './projects.js';
 
 const pageInfo = {
-  header: 'My projects.',
-  text: 'Check out my latest projects. \n What do you think?',
+  header: 'Projects',
+  text: 'Selected work.',
   image: projectImage,
 };
 

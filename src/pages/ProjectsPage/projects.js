@@ -4,8 +4,7 @@ export const projects = [
   {
     id: 1,
     header: 'Portfolio',
-    description:
-      'Website with my portfolio, CV, contacts and social media. On Contacts Page you can send me a message, using message form.',
+    description: 'Personal site with a CV, a project list, and a contact form.',
     image: images.img1,
     stack: ['React', 'TypeScript', 'Formik'],
     linkGithub: 'https://github.com/RockStar666by/portfolio',
@@ -14,7 +13,7 @@ export const projects = [
   {
     id: 2,
     header: 'Online Store',
-    description: 'E-commerce Online Store with filters and cart',
+    description: 'Online store with filters and a cart.',
     image: images.img2,
     stack: ['React', 'Redux', 'Apollo'],
     linkGithub: 'https://github.com/RockStar666by/entry-react-developer-test',

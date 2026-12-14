@@ -1,4 +1,4 @@
-import React, { ChangeEvent, useRef } from 'react';
+import React, { useRef } from 'react';
 
 import { Values } from '../../interfaces/values';
 import { Formik, Field, Form, FormikHelpers, ErrorMessage } from 'formik';
@@ -49,7 +49,7 @@ export const MessageForm: React.FC = () => {
         }
       }}
     >
-      {({ setFieldValue }) => (
+      {() => (
         <Form className="input-container">
           <div className="label-container">
             <label htmlFor="username">Name:</label>
