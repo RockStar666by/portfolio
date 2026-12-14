@@ -7,7 +7,7 @@ import { SkillsContainer } from '../../components/SkillsContainer/SkillsContaine
 
 const pageInfo = {
   header: 'About',
-  text: 'Game client engineer and rendering lead. I ship PixiJS and Spine clients: round architecture, skeletal animation, and 60 FPS budgets on low-end Android. React and Svelte are the lobby and tools shell, not the game loop.\n\nRendering lead at SportData since July 2024. I also mentor at The Rolling Scopes School. Based in Minsk. Russian — native. English — B2.',
+  text: 'Game client engineer and rendering lead at SportData since July 2024. I ship PixiJS and Spine slot clients.\n\nMentor at The Rolling Scopes School. Based in Minsk. Russian — native. English — B2.',
   image: aboutImage,
 };
 
