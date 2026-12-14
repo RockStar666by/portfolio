@@ -11,7 +11,13 @@ export const PageInfo: React.FC<PageInfoInt> = (props) => {
         <p>{props.text}</p>
         {props.children}
       </div>
-      <img className="page-image" src={props.image} alt="About" />
+      <img
+        className="page-image"
+        src={props.image}
+        alt="About"
+        width={300}
+        height={300}
+      />
     </div>
   );
 };

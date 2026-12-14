@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { NavLink, useLocation } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
+import { preloadRoute } from '../Router/loadRoute';
 import './Header.scss';
 import homeIcon from '../../assets/icons/home.png';
 import aboutIcon from '../../assets/icons/id-card.png';
@@ -7,14 +8,13 @@ import projectsIcon from '../../assets/icons/presentation.png';
 import cvIcon from '../../assets/icons/curriculum-vitae.png';
 import contactIcon from '../../assets/icons/arroba.png';
 
+const warmRoute = (path: string) => () => {
+  preloadRoute(path);
+};
+
 export const Header: React.FC = () => {
   const [scrolled, setScrolled] = useState(false);
   const burgerMenu = useRef<HTMLInputElement>(null);
-  const { pathname } = useLocation();
-
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
 
   useEffect(() => {
     if (typeof window !== 'undefined') {
@@ -56,7 +56,14 @@ export const Header: React.FC = () => {
       <nav className="header-nav">
         <ul className="header-nav-list">
           <li className="header-nav-list-li">
-            <NavLink className="nav-link" to="/" onClick={onMenuButtonClick}>
+            <NavLink
+              className="nav-link"
+              to="/"
+              onClick={onMenuButtonClick}
+              onMouseEnter={warmRoute('/')}
+              onFocus={warmRoute('/')}
+              onTouchStart={warmRoute('/')}
+            >
               <img
                 className="menu-icon"
                 src={homeIcon}
@@ -71,6 +78,9 @@ export const Header: React.FC = () => {
               className="nav-link"
               to="about"
               onClick={onMenuButtonClick}
+              onMouseEnter={warmRoute('/about')}
+              onFocus={warmRoute('/about')}
+              onTouchStart={warmRoute('/about')}
             >
               <img
                 className="menu-icon"
@@ -86,6 +96,9 @@ export const Header: React.FC = () => {
               className="nav-link"
               to="projects"
               onClick={onMenuButtonClick}
+              onMouseEnter={warmRoute('/projects')}
+              onFocus={warmRoute('/projects')}
+              onTouchStart={warmRoute('/projects')}
             >
               <img
                 className="menu-icon"
@@ -101,6 +114,9 @@ export const Header: React.FC = () => {
               className="nav-link"
               to="my-cv"
               onClick={onMenuButtonClick}
+              onMouseEnter={warmRoute('/my-cv')}
+              onFocus={warmRoute('/my-cv')}
+              onTouchStart={warmRoute('/my-cv')}
             >
               <img
                 className="menu-icon"
@@ -116,6 +132,9 @@ export const Header: React.FC = () => {
               className="nav-link"
               to="contacts"
               onClick={onMenuButtonClick}
+              onMouseEnter={warmRoute('/contacts')}
+              onFocus={warmRoute('/contacts')}
+              onTouchStart={warmRoute('/contacts')}
             >
               <img
                 className="menu-icon"

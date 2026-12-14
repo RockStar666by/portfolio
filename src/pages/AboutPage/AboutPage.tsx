@@ -4,6 +4,11 @@ import './AboutPage.scss';
 import { PageInfo } from '../../components/PageInfo/PageInfo';
 import { Timeline } from '../../components/Timeline/Timeline';
 import { SkillsContainer } from '../../components/SkillsContainer/SkillsContainer';
+import { skills } from '../../components/SkillsContainer/skills.js';
+import { preloadImage } from '../../utils/preloadImage';
+
+preloadImage(aboutImage);
+skills.forEach((skill: { image: string }) => preloadImage(skill.image));
 
 const pageInfo = {
   header: 'About',
