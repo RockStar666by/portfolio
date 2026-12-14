@@ -98,21 +98,6 @@ export const MessageForm: React.FC = () => {
             type="text"
           />
 
-          {/* <label htmlFor="file">Choose a file &#40;optional&#41;:</label>
-          <Field
-            innerRef={fileRef}
-            className="input-field choose-file"
-            id="file"
-            name="file"
-            type="file"
-            value={undefined}
-            onChange={(event: ChangeEvent<HTMLInputElement>) => {
-              if (event.target.files != null) {
-                setFieldValue('file', event.target.files[0]);
-              }
-            }}
-          /> */}
-
           <button className="send-button" type="submit">
             Send
           </button>
